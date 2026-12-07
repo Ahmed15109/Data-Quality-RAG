@@ -28,10 +28,10 @@ Team project, built in December 2024. See [Team](#team).
 |---|---|
 | **Dataset info** | Columns, types, missing percentage, unique values and memory usage |
 | **Describe** | Descriptive statistics for numeric and categorical columns |
-| **Missing values** | Fill (mean, median, mode, custom value) or drop, per column or for all columns |
+| **Missing values** | Fill with mean, median, mode or a chosen value, or drop rows |
 | **Duplicates** | Find and remove duplicate rows |
 | **Outliers** | IQR detection, then clip or drop |
-| **Transform** | Type conversion, scaling, normalization and encoding |
+| **Transform** | Rename, normalize and replace values, log and square-root transforms, one-hot encoding, group-by summaries |
 | **Visualize** | Bar, pie, histogram, box, scatter, line, area and pair plots; correlation heatmaps |
 | **Analysis** | Correlation analysis, feature importance and t-tests |
 | **Predictions** | Random Forest, SVM and Logistic Regression with accuracy, F1, precision, recall, confusion matrix and ROC curves; predict on new rows |
